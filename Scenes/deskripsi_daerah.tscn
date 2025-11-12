@@ -1,0 +1,143 @@
+[gd_scene load_steps=7 format=3 uid="uid://citlnuuf35vd6"]
+
+[ext_resource type="Script" uid="uid://dgrs6ddrqfec8" path="res://Scripts/deskripsi_daerah.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dy5nbf6g3d4tw" path="res://assets/bg.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://bhehe1kr7dw1q" path="res://assets/kayu.png" id="3_panel"]
+[ext_resource type="Texture2D" uid="uid://btcsqgjqqm3jq" path="res://assets/tombol keluar.png" id="4_tombol_merah"]
+[ext_resource type="Texture2D" uid="uid://co0pcvnadvro0" path="res://assets/tombol petunjuk.png" id="5_tombol_emas"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_abc12"]
+font_size = 48
+font_color = Color(0.960784, 0.839216, 0.52549, 1)
+outline_size = 5
+outline_color = Color(0.32549, 0.180392, 0.054902, 1)
+
+[node name="DeskripsiDaerah" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="PanelKayu" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -619.0
+offset_top = -526.0
+offset_right = 629.0
+offset_bottom = 331.778
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1, 0.9)
+texture = ExtResource("3_panel")
+
+[node name="LabelJudulDaerah" type="Label" parent="PanelKayu"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 40.0
+offset_right = 200.0
+offset_bottom = 106.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 50
+label_settings = SubResource("LabelSettings_abc12")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelDeskripsi" type="Label" parent="PanelKayu"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -444.0
+offset_top = -120.0
+offset_right = 466.0
+offset_bottom = 117.778
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = "Di sini akan diisi oleh deskripsi budaya daerah..."
+autowrap_mode = 2
+
+[node name="TombolKembali" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -339.0
+offset_top = -121.0
+offset_right = -70.0
+offset_bottom = -51.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("4_tombol_merah")
+metadata/_edit_group_ = true
+
+[node name="Label" type="Label" parent="TombolKembali"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 109.0
+offset_top = 154.0
+offset_right = -103.0
+offset_bottom = -147.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+text = "Kembali"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TombolLanjutKuis" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = -253.0
+offset_right = 332.0
+offset_bottom = -183.0
+grow_horizontal = 2
+grow_vertical = 0
+texture_normal = ExtResource("5_tombol_emas")
+
+[node name="Label" type="Label" parent="TombolLanjutKuis"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -10.0
+offset_top = -3.0
+offset_right = -10.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+text = "Lanjut ke Kuis"
+horizontal_alignment = 1
+vertical_alignment = 1

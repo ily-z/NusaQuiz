@@ -1,0 +1,239 @@
+[gd_scene load_steps=19 format=3 uid="uid://dbwqlytbq16x2"]
+
+[ext_resource type="Texture2D" uid="uid://dy5nbf6g3d4tw" path="res://assets/bg.png" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://bptec58yar0dn" path="res://Scripts/control.gd" id="1_6a6wx"]
+[ext_resource type="Texture2D" uid="uid://bhehe1kr7dw1q" path="res://assets/kayu.png" id="2_62e2m"]
+[ext_resource type="Texture2D" uid="uid://cv2womo1lahv3" path="res://assets/Screenshot_2025-10-20_130114-removebg-preview.png" id="2_ee4bf"]
+[ext_resource type="Texture2D" uid="uid://cvp1txmkrbuls" path="res://assets/ChatGPT Image 7 Okt 2025, 12.09.56.png" id="2_iy58a"]
+[ext_resource type="Texture2D" uid="uid://btcsqgjqqm3jq" path="res://assets/tombol keluar.png" id="3_kbped"]
+[ext_resource type="Texture2D" uid="uid://davgj6n6ti68k" path="res://assets/pressed-removebg-preview.png" id="5_fj5cn"]
+[ext_resource type="Texture2D" uid="uid://cawe50xnv34kk" path="res://assets/hover-removebg-preview.png" id="6_iy58a"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fj5cn"]
+texture = ExtResource("3_kbped")
+expand_margin_left = 95.0
+expand_margin_top = 300.0
+expand_margin_right = 95.0
+expand_margin_bottom = 283.0
+
+[sub_resource type="FontVariation" id="FontVariation_6a6wx"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sky72"]
+font = SubResource("FontVariation_6a6wx")
+font_size = 15
+font_color = Color(0.88443, 0.93, 0.0186, 1)
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_0ytqx"]
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_pxugv"]
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 5
+
+[sub_resource type="LabelSettings" id="LabelSettings_eh0v1"]
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_am1vj"]
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="FontFile" id="FontFile_vxodi"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fx7jt"]
+bg_color = Color(0.501961, 0.243137, 0.117647, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mft5f"]
+bg_color = Color(0.918311, 0.779418, 0.174453, 1)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6a6wx")
+
+[node name="bg" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.29
+anchor_bottom = -0.29
+offset_top = -29.08
+offset_right = 1152.0
+offset_bottom = 994.92
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0fbet")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 118.0
+offset_right = 521.0
+offset_bottom = 516.0
+scale = Vector2(0.935378, 0.967399)
+texture = ExtResource("2_iy58a")
+expand_mode = 1
+
+[node name="home" type="Button" parent="."]
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 118.0
+icon = ExtResource("2_ee4bf")
+flat = true
+expand_icon = true
+
+[node name="soal" type="Label" parent="."]
+clip_contents = true
+layout_mode = 0
+offset_left = 62.0
+offset_top = 237.0
+offset_right = 669.0
+offset_bottom = 682.0
+scale = Vector2(1.02058, 0.956477)
+theme_override_colors/font_color = Color(0.88443, 0.93, 0.0186, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 1
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxTexture_fj5cn")
+text = "MADURA TERLETAK DI PROVINSI MANA? "
+label_settings = SubResource("LabelSettings_sky72")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+clip_text = true
+
+[node name="BUTTON_A" type="TextureButton" parent="."]
+layout_mode = 1
+offset_left = 754.0
+offset_top = 14.0
+offset_right = 1148.0
+offset_bottom = 355.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_62e2m")
+texture_pressed = ExtResource("5_fj5cn")
+texture_hover = ExtResource("6_iy58a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="JawabanA" type="Label" parent="BUTTON_A"]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 131.0
+offset_right = 348.0
+offset_bottom = 236.0
+text = "kenlfkkrflkrefklrkeflkreflkrefklerklerfklerfkl"
+label_settings = SubResource("LabelSettings_0ytqx")
+autowrap_mode = 3
+clip_text = true
+
+[node name="BUTTON_B" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 759.0
+offset_top = 157.0
+offset_right = 1153.0
+offset_bottom = 498.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_62e2m")
+texture_pressed = ExtResource("5_fj5cn")
+texture_hover = ExtResource("6_iy58a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="JawabanB" type="Label" parent="BUTTON_B"]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 136.0
+offset_right = 346.0
+offset_bottom = 241.0
+pivot_offset = Vector2(148, -107)
+text = "kenlfkkrflkrefklrkeflkreflkrefklerklerfklerfkl"
+label_settings = SubResource("LabelSettings_pxugv")
+autowrap_mode = 3
+clip_text = true
+
+[node name="BUTTON_C" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 755.0
+offset_top = 320.0
+offset_right = 1149.0
+offset_bottom = 661.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_62e2m")
+texture_pressed = ExtResource("5_fj5cn")
+texture_hover = ExtResource("6_iy58a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="JawabanC" type="Label" parent="BUTTON_C"]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 127.0
+offset_right = 340.0
+offset_bottom = 232.0
+text = "kenlfkkrflkrefklrkeflkreflkrefklerklerfklerfkl"
+label_settings = SubResource("LabelSettings_eh0v1")
+autowrap_mode = 3
+clip_text = true
+
+[node name="BUTTON_D" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 750.0
+offset_top = 472.0
+offset_right = 1144.0
+offset_bottom = 813.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_62e2m")
+texture_pressed = ExtResource("5_fj5cn")
+texture_hover = ExtResource("6_iy58a")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="JawabanD" type="Label" parent="BUTTON_D"]
+layout_mode = 0
+offset_left = 69.0
+offset_top = 140.0
+offset_right = 359.0
+offset_bottom = 245.0
+text = "kenlfkkrflkrefklrkeflkreflkrefklerklerfklerfkl"
+label_settings = SubResource("LabelSettings_am1vj")
+autowrap_mode = 3
+clip_text = true
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 114.0
+offset_top = 41.0
+offset_right = 1127.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0.706123, 0.512793, 0.203404, 1)
+theme_override_fonts/font = SubResource("FontFile_vxodi")
+theme_override_styles/background = SubResource("StyleBoxFlat_fx7jt")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mft5f")
+step = 1.0
+
+[node name="BtnNext" type="Button" parent="ProgressBar"]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Label" type="Label" parent="ProgressBar"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

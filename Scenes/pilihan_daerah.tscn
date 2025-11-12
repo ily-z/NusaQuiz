@@ -1,0 +1,364 @@
+[gd_scene load_steps=6 format=3 uid="uid://c6w8f7v5g0h1x"]
+
+[ext_resource type="Script" uid="uid://cbnrfl0tt8ecg" path="res://Scripts/pilihan_daerah.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dy5nbf6g3d4tw" path="res://assets/bg.png" id="2_bg"]
+[ext_resource type="Texture2D" uid="uid://cpbxmocwv82da" path="res://assets/peta_indonesia.png" id="3_peta"]
+[ext_resource type="Texture2D" uid="uid://dwc5fns3fp28y" path="res://assets/pin_lokasi.png" id="4_pin"]
+[ext_resource type="Texture2D" uid="uid://btcsqgjqqm3jq" path="res://assets/tombol keluar.png" id="5_kembali"]
+
+[node name="PilihanDaerah" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+
+[node name="PetaContainer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -512.0
+offset_top = -300.0
+offset_right = 512.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PetaIndonesia" type="TextureRect" parent="PetaContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -146.0
+offset_top = -147.0
+offset_right = 125.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_peta")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitikSumatera" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 290.0
+offset_right = 2088.0
+offset_bottom = 2290.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikSumatera"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1900.0
+offset_top = -700.0
+offset_right = 4601.0
+offset_bottom = -700.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Sumatera"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikKalimantan" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 339.0
+offset_top = 234.0
+offset_right = 2339.0
+offset_bottom = 2234.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikKalimantan"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2100.0
+offset_top = -800.0
+offset_right = 5656.0
+offset_bottom = -800.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Kalimantan"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikJawa" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 319.0
+offset_top = 400.0
+offset_right = 2319.0
+offset_bottom = 2400.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikJawa"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1900.0
+offset_top = -600.0
+offset_right = 2176.0
+offset_bottom = -600.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Jawa"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikSulawesi" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 531.0
+offset_top = 258.0
+offset_right = 2531.0
+offset_bottom = 2258.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikSulawesi"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2700.0
+offset_top = -700.0
+offset_right = 4902.0
+offset_bottom = -700.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Sulawesi"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikPapua" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 992.0
+offset_top = 286.0
+offset_right = 2992.0
+offset_bottom = 2286.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikPapua"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2300.0
+offset_top = -700.0
+offset_right = 3333.0
+offset_bottom = -700.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Papua"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikBali" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 414.0
+offset_right = 2393.0
+offset_bottom = 2414.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikBali"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2000.0
+offset_top = -600.0
+offset_right = 2000.0
+offset_bottom = -600.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Bali"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikNusaTenggara" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 527.0
+offset_top = 422.0
+offset_right = 2527.0
+offset_bottom = 2422.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikNusaTenggara"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2100.0
+offset_top = -800.0
+offset_right = 7325.0
+offset_bottom = -800.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Nusa Tenggara"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikMaluku" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 281.0
+offset_right = 2710.0
+offset_bottom = 2281.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikMaluku"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2000.0
+offset_top = -100.0
+offset_right = 3623.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Maluku"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikBanten" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 175.0
+offset_top = 371.0
+offset_right = 2175.0
+offset_bottom = 2371.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikBanten"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1400.0
+offset_top = -600.0
+offset_right = 2879.0
+offset_bottom = -600.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Banten"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TitikYogyakarta" type="TextureButton" parent="PetaContainer"]
+layout_mode = 0
+offset_left = 273.0
+offset_top = 396.0
+offset_right = 2273.0
+offset_bottom = 2396.0
+scale = Vector2(0.02, 0.02)
+texture_normal = ExtResource("4_pin")
+
+[node name="Label" type="Label" parent="PetaContainer/TitikYogyakarta"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3900.0
+offset_top = 1650.0
+offset_right = -469.0
+offset_bottom = 1012.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 1000
+text = "Yogyakarta"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TombolKembali" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -306.0
+offset_right = 354.0
+offset_bottom = 44.0
+grow_vertical = 0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("5_kembali")
+
+[node name="Label" type="Label" parent="TombolKembali"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = 4.0
+offset_right = -2.0
+offset_bottom = 4.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 35
+text = "Kembali"
+horizontal_alignment = 1
+vertical_alignment = 1

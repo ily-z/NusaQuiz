@@ -1,0 +1,38 @@
+[
+  {
+	"id_jawaban": 1,
+	"id_soal_fk": 1,
+	"teks_jawaban": "Reog Ponorogo",
+	"is_benar": 1
+  },
+  {
+	"id_jawaban": 2,
+	"id_soal_fk": 1,
+	"teks_jawaban": "Tari Piring",
+	"is_benar": 0
+  },
+  {
+	"id_jawaban": 3,
+	"id_soal_fk": 2,
+	"teks_jawaban": "Tari Kecak",
+	"is_benar": 1
+  },
+  {
+	"id_jawaban": 4,
+	"id_soal_fk": 2,
+	"teks_jawaban": "Tari Saman",
+	"is_benar": 0
+  },
+  {
+	"id_jawaban": 5,
+	"id_soal_fk": 3,
+	"teks_jawaban": "Reog Ponorogo",
+	"is_benar": 1
+  },
+  {
+	"id_jawaban": 6,
+	"id_soal_fk": 3,
+	"teks_jawaban": "Tari piring",
+	"is_benar": 0
+  }
+]

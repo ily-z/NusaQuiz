@@ -1,0 +1,20 @@
+[
+  {
+	"id_soal": 1,
+	"id_kuis_fk": 1,
+	"teks_soal": "Apa nama tarian khas dari Ponorogo?",
+	"pembahasan": "Reog Ponorogo berasal dari Ponorogo, Jawa Timur."
+  },
+  {
+	"id_soal": 2,
+	"id_kuis_fk": 2,
+	"teks_soal": "Tarian apa yang terkenal dari Bali?",
+	"pembahasan": "Tari Kecak berasal dari Bali."
+  },
+  {
+	"id_soal": 3,
+	"id_kuis_fk": 1,
+	"teks_soal": "Apa nama tarian khas dari Ponorogo0?",
+	"pembahasan": "Reog Ponorogo berasal dari Ponorogo, Jawa Timur."
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+	"id_daerah": 1,
+	"nama_daerah": "Jawa Timur",
+	"deskripsi": "Budaya khas Jawa Timur seperti Reog Ponorogo dan Ludruk.",
+	"coord_x": 112,
+	"coord_y": -7
+  },
+  {
+	"id_daerah": 2,
+	"nama_daerah": "Bali",
+	"deskripsi": "Budaya Bali terkenal dengan tari Kecak dan upacara keagamaannya.",
+	"coord_x": 115,
+	"coord_y": -8
+  }
+]

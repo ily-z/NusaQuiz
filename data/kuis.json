@@ -1,0 +1,14 @@
+[
+  {
+	"id_kuis": 1,
+	"id_daerah_fk": 1,
+	"id_kategori_fk": 1,
+	"judul_kuis": "Kuis Tarian Jawa Timur"
+  },
+  {
+	"id_kuis": 2,
+	"id_daerah_fk": 2,
+	"id_kategori_fk": 1,
+	"judul_kuis": "Kuis Tarian Bali"
+  }
+]

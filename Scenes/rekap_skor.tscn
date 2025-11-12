@@ -1,0 +1,178 @@
+[gd_scene load_steps=12 format=3 uid="uid://c2jgn6k7cjby8"]
+
+[ext_resource type="Texture2D" uid="uid://dy5nbf6g3d4tw" path="res://assets/bg.png" id="1_fk027"]
+[ext_resource type="Script" uid="uid://twfgycvtv0wf" path="res://Scripts/rekap_skor.gd" id="1_g6vtn"]
+[ext_resource type="Texture2D" uid="uid://co0pcvnadvro0" path="res://assets/tombol petunjuk.png" id="3_fm5g0"]
+[ext_resource type="Texture2D" uid="uid://btcsqgjqqm3jq" path="res://assets/tombol keluar.png" id="4_rufkl"]
+[ext_resource type="Texture2D" uid="uid://cv2womo1lahv3" path="res://assets/Screenshot_2025-10-20_130114-removebg-preview.png" id="5_3cpy1"]
+[ext_resource type="Texture2D" uid="uid://bak42i1c2wat0" path="res://assets/wood texture framewood.png" id="6_g6vtn"]
+[ext_resource type="Texture2D" uid="uid://cawe50xnv34kk" path="res://assets/hover-removebg-preview.png" id="7_fm5g0"]
+[ext_resource type="Texture2D" uid="uid://b7575527lkwt5" path="res://assets/score line.png" id="8_3cpy1"]
+[ext_resource type="Texture2D" uid="uid://d2h2qat2f0emi" path="res://assets/score red.png" id="9_ep117"]
+[ext_resource type="Texture2D" uid="uid://me143kv2fl2d" path="res://assets/score green.png" id="10_cu4hu"]
+
+[sub_resource type="Theme" id="Theme_fmpkp"]
+
+[node name="rekap skor" type="Control"]
+layout_mode = 3
+anchor_right = 2.191
+anchor_bottom = 1.723
+offset_left = 5.0
+offset_top = -6.0
+offset_right = -1198.48
+offset_bottom = -265.56
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.791795, 0.791795)
+script = ExtResource("1_g6vtn")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.289
+anchor_top = -0.007
+anchor_right = 0.999
+anchor_bottom = 0.987
+offset_left = 461.689
+offset_top = -0.133
+offset_right = -0.39917
+offset_bottom = -0.24707
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fk027")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="pilihan daerah" type="TextureButton" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 886.0
+offset_top = 736.0
+offset_right = 1117.0
+offset_bottom = 766.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("3_fm5g0")
+
+[node name="Label" type="Label" parent="Control/pilihan daerah"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.915
+anchor_top = -2.379
+anchor_right = 0.915
+anchor_bottom = -2.379
+offset_left = -230.965
+offset_top = 169.53
+offset_right = 0.0349884
+offset_bottom = 224.53
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 33
+text = "Home"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="mulai ulang" type="TextureButton" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 433.193
+offset_top = 588.536
+offset_right = 743.193
+offset_bottom = 898.536
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("4_rufkl")
+
+[node name="Label" type="Label" parent="Control/mulai ulang"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.319
+anchor_top = 0.429
+anchor_right = 0.319
+anchor_bottom = 0.429
+offset_left = -50.65
+offset_top = -0.150009
+offset_right = 176.35
+offset_bottom = 68.85
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "mulai ulang"
+
+[node name="home" type="Button" parent="Control"]
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 118.0
+icon = ExtResource("5_3cpy1")
+flat = true
+expand_icon = true
+
+[node name="WoodTextureFramewood" type="Sprite2D" parent="."]
+position = Vector2(818, 437)
+rotation = 1.57112
+texture = ExtResource("6_g6vtn")
+
+[node name="Hover-removebg-preview" type="Sprite2D" parent="."]
+position = Vector2(804.501, 93.4586)
+scale = Vector2(1.43465, 0.613666)
+texture = ExtResource("7_fm5g0")
+
+[node name="Label" type="Label" parent="Hover-removebg-preview"]
+offset_left = -237.687
+offset_top = -45.2771
+offset_right = 238.313
+offset_bottom = 98.7229
+theme_override_font_sizes/font_size = 30
+text = "permainan telah 
+berakhir"
+horizontal_alignment = 1
+uppercase = true
+
+[node name="ScoreLine" type="Sprite2D" parent="."]
+position = Vector2(817.131, 286.69)
+scale = Vector2(0.136284, 0.123374)
+texture = ExtResource("8_3cpy1")
+
+[node name="Label" type="Label" parent="ScoreLine"]
+offset_left = -1408.6
+offset_top = -286.63
+offset_right = 909.404
+offset_bottom = 326.37
+theme = SubResource("Theme_fmpkp")
+theme_override_font_sizes/font_size = 400
+text = "total skor: "
+
+[node name="ScoreRed" type="Sprite2D" parent="."]
+position = Vector2(963.634, 484.974)
+scale = Vector2(0.0894, 0.103674)
+texture = ExtResource("9_ep117")
+
+[node name="Label" type="Label" parent="ScoreRed"]
+offset_left = -1158.41
+offset_top = -194.911
+offset_right = -75.4139
+offset_bottom = 283.089
+theme_override_font_sizes/font_size = 350
+text = "salah: "
+
+[node name="ScoreGreen" type="Sprite2D" parent="."]
+position = Vector2(664.314, 484.974)
+scale = Vector2(0.0886099, 0.10549)
+texture = ExtResource("10_cu4hu")
+
+[node name="Label" type="Label" parent="ScoreGreen"]
+offset_left = -1168.74
+offset_top = -203.528
+offset_right = -232.744
+offset_bottom = 617.472
+theme_override_font_sizes/font_size = 350
+text = "benar:
+"

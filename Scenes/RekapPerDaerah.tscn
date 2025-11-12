@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://unb5867vqyo7"]
+
+[ext_resource type="Texture2D" uid="uid://dy5nbf6g3d4tw" path="res://assets/bg.png" id="1_lshsc"]
+[ext_resource type="Script" uid="uid://cjqo1j86wtiyp" path="res://Scripts/rekap_per_daerah.gd" id="1_sahqn"]
+[ext_resource type="Texture2D" uid="uid://cv2womo1lahv3" path="res://assets/Screenshot_2025-10-20_130114-removebg-preview.png" id="3_ga8t5"]
+
+[node name="RekapPerDaerah" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sahqn")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.999
+anchor_bottom = 0.987
+offset_left = -3.0
+offset_top = 1.0
+offset_right = -3.71997
+offset_bottom = 3.9259
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_lshsc")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2
+anchor_top = 0.139
+anchor_right = 0.804
+anchor_bottom = 0.522
+offset_left = -2.0
+offset_top = -2.08001
+offset_right = -0.119995
+offset_bottom = 0.160004
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer"]
+layout_mode = 2
+columns = 4
+
+[node name="Header_Daerah" type="Label" parent="ScrollContainer/GridContainer"]
+layout_mode = 2
+
+[node name="Header_Benar" type="Label" parent="ScrollContainer/GridContainer"]
+layout_mode = 2
+
+[node name="Header_Salah" type="Label" parent="ScrollContainer/GridContainer"]
+layout_mode = 2
+
+[node name="TotalScore" type="Label" parent="."]
+layout_mode = 0
+offset_left = 249.0
+offset_top = 391.0
+offset_right = 1021.0
+offset_bottom = 440.0
+text = "Total
+"
+
+[node name="home" type="Button" parent="."]
+layout_mode = 0
+offset_right = 110.0
+offset_bottom = 118.0
+icon = ExtResource("3_ga8t5")
+flat = true
+expand_icon = true
